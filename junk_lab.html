@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Junk Lab | Official Laboratory Website</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts (Inter & Noto Sans TC for Bopomofo) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans TC', sans-serif;
+            scroll-behavior: smooth;
+        }
+        /* Glassmorphism for Navbar */
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <nav class="fixed w-full z-50 glass-nav border-b border-slate-200 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <!-- Lab Logo / Name -->
+                <div class="flex-shrink-0 flex items-center cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <i data-lucide="flask-conical" class="h-8 w-8 text-blue-600 mr-2"></i>
+                    <span class="font-bold text-2xl tracking-tight text-slate-900">Junk Lab</span>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#news" class="text-slate-600 hover:text-blue-600 font-medium transition">News</a>
+                    <a href="#about" class="text-slate-600 hover:text-blue-600 font-medium transition">About Us</a>
+                    <a href="#research" class="text-slate-600 hover:text-blue-600 font-medium transition">Research Areas</a>
+                    <a href="#members" class="text-slate-600 hover:text-blue-600 font-medium transition">Members</a>
+                    <a href="#publications" class="text-slate-600 hover:text-blue-600 font-medium transition">Publications</a>
+                    <a href="#contact" class="text-slate-600 hover:text-blue-600 font-medium transition">Contact</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-slate-900 focus:outline-none">
+                        <i data-lucide="menu" class="h-6 w-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 shadow-lg">
+            <a href="#news" class="block px-4 py-3 text-slate-600 hover:bg-slate-50 hover:text-blue-600">News</a>
+            <a href="#about" class="block px-4 py-3 text-slate-600 hover:bg-slate-50 hover:text-blue-600">About Us</a>
+            <a href="#research" class="block px-4 py-3 text-slate-600 hover:bg-slate-50 hover:text-blue-600">Research Areas</a>
+            <a href="#members" class="block px-4 py-3 text-slate-600 hover:bg-slate-50 hover:text-blue-600">Members</a>
+            <a href="#publications" class="block px-4 py-3 text-slate-600 hover:bg-slate-50 hover:text-blue-600">Publications</a>
+            <a href="#contact" class="block px-4 py-3 text-slate-600 hover:bg-slate-50 hover:text-blue-600">Contact</a>
+        </div>
+    </nav>
+
+    <header id="home" class="relative pt-16 h-screen flex items-center justify-center overflow-hidden">
+        <img src="lab.png" 
+             alt="Junk Lab Background" 
+             class="absolute inset-0 w-full h-full object-cover z-0"
+             onerror="this.src='https://placehold.co/1920x1080/1e293b/ffffff?text=Junk+Lab+Background'">
+        
+        <!-- Dark Overlay -->
+        <div class="absolute inset-0 bg-slate-900/60 z-10"></div>
+
+        <div class="relative z-20 text-center px-4 max-w-4xl mx-auto">
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-6 tracking-tight">
+                Welcome to <span class="text-blue-400">Junk Lab</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-slate-200 mb-10 leading-relaxed">
+                We are dedicated to dedication.
+            </p>
+            <a href="#about" class="inline-flex items-center justify-center px-8 py-3 text-base font-medium rounded-full text-white bg-blue-600 hover:bg-blue-700 transition shadow-lg hover:shadow-xl">
+                Learn More
+                <i data-lucide="arrow-down" class="ml-2 h-5 w-5"></i>
+            </a>
+        </div>
+    </header>
+
+    <section id="news" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">News</h2>
+                <div class="h-1 w-20 bg-blue-600 mx-auto rounded"></div>
+            </div>
+
+            <div class="space-y-6">
+                <!-- News Item 1 (With Google Form) -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition flex flex-col md:flex-row gap-6 items-start">
+                    <div class="flex-shrink-0 text-center md:text-left w-full md:w-32">
+                        <div class="text-sm font-bold text-blue-600 uppercase tracking-wider">May 2026</div>
+                        <div class="text-3xl font-extrabold text-slate-900">29</div>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">Registration for Participation in the Experiment on Rapid Oxidation of Dehydrated Woody Plant Stems to Denature Proteins</h3>
+                        <p class="text-slate-600 mb-4">The lab will travel to the Republic of China during the summer independent research period to replicate this experiment. Students must cover their own travel expenses.</p>
+                        
+                        <!-- 📝 Google Form Link Button -->
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSc5qkd9SeC5rqMy-ozqalpP4dieawXHxdMfyqFtBmLnx8ajPQ/viewform?usp=publish-editor" target="_blank" class="inline-flex items-center px-4 py-2 bg-blue-50 text-blue-700 hover:bg-blue-100 font-semibold rounded-lg transition-colors border border-blue-200">
+                            <i data-lucide="clipboard-list" class="h-5 w-5 mr-2"></i>
+                            Register via Google Forms
+                        </a>
+                    </div>
+                </div>
+
+                <!-- News Item 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition flex flex-col md:flex-row gap-6 items-start">
+                    <div class="flex-shrink-0 text-center md:text-left w-full md:w-32">
+                        <div class="text-sm font-bold text-blue-600 uppercase tracking-wider">May 2026</div>
+                        <div class="text-3xl font-extrabold text-slate-900">29</div>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">Today, Junk Lab, is, Officially, Established</h3>
+                        <p class="text-slate-600">The sun in the sky is red, so red.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">About Us</h2>
+                <div class="h-1 w-20 bg-blue-600 mx-auto rounded"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="https://placehold.co/600x400/e2e8f0/475569?text=Lab+Environment" 
+                         alt="Lab Environment" 
+                         class="rounded-xl shadow-lg w-full object-cover aspect-video">
+                </div>
+                <div>
+                    <h3 class="text-2xl font-semibold text-slate-800 mb-4">Welcome to Junk Lab</h3>
+                    <p class="text-slate-600 leading-relaxed mb-6 text-lg">
+                        Waiting for AD.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed text-lg">
+                        I don't know what to say here.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="research" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Research Areas</h2>
+                <div class="h-1 w-20 bg-blue-600 mx-auto rounded"></div>
+                <p class="mt-6 text-lg text-slate-600 max-w-2xl mx-auto">
+                    Our research mainly focuses on the following three core areas, combining basic theory and practical applications, failing to solve various complex modern problems.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Research Area 1 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <img src="aspect1.jpg" class="w-full h-48 object-cover" alt="Research Area 1" onerror="this.src='https://placehold.co/400x250/cbd5e1/1e293b?text=Research+1'">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Critique of Traffic and Politics in East Asian Island Nations</h3>
+                        <p class="text-slate-600">The Ministry of Transportation and Communications of the Republic of China is shit.</p>
+                    </div>
+                </div>
+
+                <!-- Research Area 2 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <img src="gemini.png" class="w-full h-48 object-cover" alt="Research Area 2" onerror="this.src='https://placehold.co/400x250/cbd5e1/1e293b?text=Research+2'">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Artificial Intelligence Applications and Exploration</h3>
+                        <p class="text-slate-600">Gemini, please help me complete this homework.</p>
+                    </div>
+                </div>
+
+                <!-- Research Area 3 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <img src="https://placehold.co/400x250/cbd5e1/1e293b?text=ㄏㄧㄐㄌ" class="w-full h-48 object-cover" alt="Research Area 3">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Encrypted Communication Research and Applications</h3>
+                        <p class="text-slate-600">ㄨㄨㄇㄇ一ㄑㄑㄖㄅ。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="members" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Members</h2>
+                <div class="h-1 w-20 bg-blue-600 mx-auto rounded"></div>
+            </div>
+
+            <!-- Principal Investigators -->
+            <div class="mb-16">
+                <h3 class="text-2xl font-semibold text-slate-800 mb-8 border-l-4 border-blue-600 pl-4">Principal Investigators</h3>
+                
+                <!-- Prof 1 -->
+                <div class="flex flex-col md:flex-row items-center md:items-start gap-8 bg-slate-50 p-8 rounded-2xl mb-8">
+                    <img src="wucc.jpg" alt="Prof. Wu Hung-Chi" class="w-48 h-48 rounded-full object-cover shadow-md border-4 border-white" onerror="this.src='https://placehold.co/200x200/94a3b8/ffffff?text=PI'">
+                    <div>
+                        <h4 class="text-2xl font-bold text-slate-900 mb-2">Prof. Wu Hung-Chi</h4>
+                        <p class="text-blue-600 font-medium mb-4">Distinguished Professor</p>
+                        <ul class="text-slate-600 space-y-2 mb-4">
+                            <li>If you think it is, it is; if not, it's not.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Prof 2 -->
+                <div class="flex flex-col md:flex-row items-center md:items-start gap-8 bg-slate-50 p-8 rounded-2xl mb-8">
+                    <img src="sochi.png" alt="Prof. Li Shao-Chi" class="w-48 h-48 rounded-full object-cover shadow-md border-4 border-white" onerror="this.src='https://placehold.co/200x200/94a3b8/ffffff?text=PI'">
+                    <div>
+                        <h4 class="text-2xl font-bold text-slate-900 mb-2">Prof. Li Shao-Chi</h4>
+                        <p class="text-blue-600 font-medium mb-4">Chair Professor</p>
+                        <ul class="text-slate-600 space-y-2 mb-4">
+                            <li>🎓 Ph.D. in Biological Science and Technology, National Yang Ming Chiao Tung University</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Prof 3 -->
+                <div class="flex flex-col md:flex-row items-center md:items-start gap-8 bg-slate-50 p-8 rounded-2xl">
+                    <img src="echen.png" alt="Prof. Wang Ta-Ming" class="w-48 h-48 rounded-full object-cover shadow-md border-4 border-white" onerror="this.src='https://placehold.co/200x200/94a3b8/ffffff?text=PI'">
+                    <div>
+                        <h4 class="text-2xl font-bold text-slate-900 mb-2">Prof.  Echen Lin</h4>
+                        <p class="text-blue-600 font-medium mb-4">Professor</p>
+                        <ul class="text-slate-600 space-y-2 mb-4">
+                            <li>🎓 Ph.D. in Electrical Engineering, National Cheng Kung University</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="publications" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Publications</h2>
+                <div class="h-1 w-20 bg-blue-600 mx-auto rounded"></div>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                <ul class="space-y-6 divide-y divide-slate-100">
+                    
+                    <!-- Publication 1: Traffic/Politics (Prof. Wu & Prof. Li) -->
+                    <li class="pt-6 first:pt-0 flex flex-col md:flex-row gap-4 hover:bg-slate-50 transition p-2 rounded">
+                        <div class="flex-shrink-0">
+                            <span class="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded font-semibold">2025 / Journal</span>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-slate-900 mb-1">A Critical Analysis of Traffic Policies and Infrastructure Failures in East Asian Island Nations</h4>
+                            <p class="text-slate-600 mb-1"><strong>Wu Hung-Chi</strong>, <strong>Li Shao-Chi</strong></p>
+                            <p class="text-sm text-slate-500 italic">Journal of Transport Geography and Political Science</p>
+                            <a href="#" class="text-sm text-blue-600 hover:underline mt-2 inline-block">📄 View PDF / DOI</a>
+                        </div>
+                    </li>
+
+                    <!-- Publication 2: Artificial Intelligence (Prof. Li & Prof. Wang) -->
+                    <li class="pt-6 flex flex-col md:flex-row gap-4 hover:bg-slate-50 transition p-2 rounded">
+                        <div class="flex-shrink-0">
+                            <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded font-semibold">2024 / Conference</span>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-slate-900 mb-1">Exploring Novel Applications of Large Language Models in Academic Task Completion</h4>
+                            <p class="text-slate-600 mb-1"><strong>Li Shao-Chi</strong>, <strong>Echen Lin</strong></p>
+                            <p class="text-sm text-slate-500 italic">International Conference on Artificial Intelligence Applications (ICAIA)</p>
+                            <a href="#" class="text-sm text-blue-600 hover:underline mt-2 inline-block">📄 View PDF / DOI</a>
+                        </div>
+                    </li>
+
+                    <!-- Publication 3: Encrypted Communication (Prof. Wang & Prof. Wu) -->
+                    <li class="pt-6 flex flex-col md:flex-row gap-4 hover:bg-slate-50 transition p-2 rounded">
+                        <div class="flex-shrink-0">
+                            <span class="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded font-semibold">2023 / Conference</span>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-slate-900 mb-1">Advanced Encrypted Communication Protocols for Secure Bopomofo Data Transmission</h4>
+                            <p class="text-slate-600 mb-1"><strong>Echen Lin</strong>, <strong>Wu Hung-Chi</strong></p>
+                            <p class="text-sm text-slate-500 italic">IEEE Symposium on Security and Privacy</p>
+                        </div>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Contact</h2>
+                <div class="h-1 w-20 bg-blue-600 mx-auto rounded"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div class="flex flex-col justify-center space-y-6 bg-slate-50 p-8 rounded-2xl">
+                    <h3 class="text-2xl font-bold text-slate-900 mb-4">Junk Lab welcomes your participation and feedback</h3>
+                    
+                    <div class="flex items-start">
+                        <i data-lucide="map-pin" class="h-6 w-6 text-blue-600 mt-1 mr-4 flex-shrink-0"></i>
+                        <div>
+                            <h4 class="font-bold text-slate-800">Laboratory Location</h4>
+                            <p class="text-slate-600">University Centre in Svalbard (UNIS), Longyearbyen 9170, Svalbard and Jan Mayen, Norway</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start">
+                        <i data-lucide="mail" class="h-6 w-6 text-blue-600 mt-1 mr-4 flex-shrink-0"></i>
+                        <div>
+                            <h4 class="font-bold text-slate-800">Email</h4>
+                            <p class="text-slate-600">junklab.contact@unis.edu.no</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <i data-lucide="phone" class="h-6 w-6 text-blue-600 mt-1 mr-4 flex-shrink-0"></i>
+                        <div>
+                            <h4 class="font-bold text-slate-800">Phone</h4>
+                            <p class="text-slate-600">+47 79 02 33 00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Google Maps -->
+                <div class="h-96 bg-gray-200 rounded-2xl overflow-hidden shadow-inner relative">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d814.3581090779409!2d15.650572170802386!3d78.22265013561677!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x459c52d7ba1bfac1%3A0xc112825de8d9cddd!2z5pav55Om5be05aSn5a245Lit5b-D!5e0!3m2!1szh-TW!2stw!4v1780033857640!5m2!1szh-TW!2stw" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-slate-300 py-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-4 md:mb-0">
+                <span class="font-bold text-white text-xl mr-2">Junk Lab</span>
+                <span class="text-sm">© 2026 All Rights Reserved.</span>
+            </div>
+            <div class="text-sm">
+                <a href="#" class="hover:text-white transition">OO University, Department of OO</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Initialize Lucide Icons and Mobile Menu -->
+    <script>
+        lucide.createIcons();
+
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
